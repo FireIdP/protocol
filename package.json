@@ -6,7 +6,7 @@
   "scripts": {
     "lint": "eslint .",
     "lint:ci": "eslint .",
-    "test": "tap --no-cov -R terse",
+    "test": "tap -R terse",
     "test:ci": "tap --coverage-report=lcovonly -R terse",
     "test:cov": "tap -R terse",
     "test:cov:html": "tap --coverage-report=html -R terse",
@@ -26,12 +26,12 @@
   },
   "homepage": "https://github.com/ldapjs/protocol#readme",
   "devDependencies": {
-    "@fastify/pre-commit": "^2.0.2",
-    "eslint": "^8.17.0",
-    "eslint-config-standard": "^17.0.0",
-    "eslint-plugin-import": "^2.26.0",
-    "eslint-plugin-n": "^15.2.1",
-    "eslint-plugin-promise": "^6.0.0",
-    "tap": "^16.2.0"
+    "@fastify/pre-commit": "^2.2.1",
+    "eslint": "^9.39.1",
+    "eslint-config-standard": "^17.1.0",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-n": "^17.23.1",
+    "eslint-plugin-promise": "^7.2.1",
+    "tap": "^21.1.3"
   }
 }
